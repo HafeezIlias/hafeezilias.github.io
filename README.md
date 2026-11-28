@@ -2,7 +2,7 @@
 
 # Hafeez Ilias
 
-**Software Developer Intern @ Deloitte | Full-Stack & IoT Developer**
+**Full-Stack & IoT Developer | Ex-Software Developer Intern @ Deloitte**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hafeez-ilias)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HafeezIlias)
@@ -14,7 +14,7 @@
 
 ### About
 
-Software and IoT Developer with hands-on experience building full-stack web applications, cross-platform mobile apps, and smart IoT systems. Currently interning at **Deloitte** in software development, with a background in cloud infrastructure (AWS & GCP certified) and leadership through two years as **Student Representative Council (MPP)** at Universiti Utara Malaysia.
+Software and IoT Developer with hands-on experience building full-stack web applications, cross-platform mobile apps, and smart IoT systems. Completed a software development internship at **Deloitte**, with a background in cloud infrastructure (AWS & GCP certified) and leadership through two years as **Student Representative Council (MPP)** at Universiti Utara Malaysia.
 
 ---
 
@@ -22,7 +22,7 @@ Software and IoT Developer with hands-on experience building full-stack web appl
 
 | Role | Organization | Period |
 |------|-------------|--------|
-| Software Developer Intern | **Deloitte** | Apr 2026 — Present |
+| Software Developer Intern | **Deloitte** | Apr 2026 — Sep 2026 |
 | MCMC Makerspace Member | **Universiti Utara Malaysia** | Jan 2024 — Jan 2026 |
 | Student Representative Council — SOC (MPP) | **Universiti Utara Malaysia** | Jan 2023 — Dec 2025 |
 | Executive Media — Student Representative Council | **Universiti Utara Malaysia** | Dec 2023 — Dec 2024 |
@@ -86,32 +86,13 @@ Software and IoT Developer with hands-on experience building full-stack web appl
 
 | Project | Description | Stack | Status |
 |---------|-------------|-------|:------:|
-| [WhatsApp Status HD](https://convertwhatsappstatustohd.my/) | Upload HD photos & videos to WhatsApp Status without compression | H.264, FFmpeg, Web | `Live` |
+| [FeeyazHD](https://feeyazhd.my/) ([Android](https://play.google.com/store/apps/details?id=my.feeyazhd.app) · [MakaKami](https://makakami.com.my/app/feeyazhd)) | HD Status Converter for WhatsApp: auto-splits long videos, photo to HD clip, delivered to your chat | React, Node.js · Web & Android | `Live` |
+| [KamiHomestay](https://kamihomestay.feeyaztechnology.my/) | Homestay management platform for Malaysian owners: own booking site, FPX/DuitNow payments, WhatsApp guest updates, no monthly fee | Next.js, React, TypeScript, PostgreSQL, Prisma, Tailwind CSS, Docker · Web & PWA | `Beta` |
 | [Property Sales & Rent](https://feeyazestate.hafeezilias.my/) | Platform for property sale, rent, owner & agency management | React, Vite, TypeScript, Tailwind, Node.js, Express, Docker, Nginx, Cloudflare Tunnel | `Live` |
 | [TrailBeacon](https://hafeezilias.github.io/TrailBeacon-Project-Production/) | IoT-based hiker tracking in areas without network coverage | Firebase, MERN, IoT | `Live` |
 | Membership App | Club membership with payment integration, voting, e-commerce & events | Flutter, PHP | `Updating` |
-| MudahScan | Free document scanning app — no hosting required | Flutter, BLoC | `UAT` |
 | MenuSnap | Food ordering system with QR code menus and POS | React, Node.js | `In Dev` |
 | KahwinSettle | Marriage management system for mobile | Flutter, GetX | `In Dev` |
-
----
-
-### Currently Building
-
-- **WhatsApp Status HD Converter** — Free tool to upload HD media to WhatsApp Status without compression → [Live](https://convertwhatsappstatustohd.my/)
-- **MenuSnap** — Complete food ordering system with QR and POS
-- **TrailBeacon** — IoT hiker tracking without network coverage → [Live](https://hafeezilias.github.io/TrailBeacon-Project-Production/)
-- **MudahScan** — Free document scanning app (CamScanner alternative, no hosting needed)
-
----
-
-### Currently Learning
-
-| Area | Focus |
-|------|-------|
-| Backend & Architecture | MERN stack scalability, performance optimization, API security |
-| Mobile Development | Production Flutter architecture, state management, IoT integration |
-| Cloud & DevOps | Docker containerization, AWS cloud infrastructure, CI/CD pipelines |
 
 ---
 
