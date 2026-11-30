@@ -88,10 +88,10 @@ Software and IoT Developer with hands-on experience building full-stack web appl
 |---------|-------------|-------|:------:|
 | [FeeyazHD](https://feeyazhd.my/) ([Android](https://play.google.com/store/apps/details?id=my.feeyazhd.app) · [MakaKami](https://makakami.com.my/app/feeyazhd)) | HD Status Converter for WhatsApp: auto-splits long videos, photo to HD clip, delivered to your chat | React, Node.js · Web & Android | `Live` |
 | [KamiHomestay](https://kamihomestay.feeyaztechnology.my/) | Homestay management platform for Malaysian owners: own booking site, FPX/DuitNow payments, WhatsApp guest updates, no monthly fee | Next.js, React, TypeScript, PostgreSQL, Prisma, Tailwind CSS, Docker · Web & PWA | `Beta` |
+| [MenuSnap](https://menusnap.my/) | QR table ordering platform for Malaysian restaurants: scan-to-order, kitchen display, POS, reservations, FPX/DuitNow/card via CHIP, from RM 79/month | Next.js, React, TypeScript, PostgreSQL, Prisma, Tailwind CSS, Redis, Docker · Web & PWA | `Beta` |
 | [Property Sales & Rent](https://feeyazestate.hafeezilias.my/) | Platform for property sale, rent, owner & agency management | React, Vite, TypeScript, Tailwind, Node.js, Express, Docker, Nginx, Cloudflare Tunnel | `Live` |
 | [TrailBeacon](https://hafeezilias.github.io/TrailBeacon-Project-Production/) | IoT-based hiker tracking in areas without network coverage | Firebase, MERN, IoT | `Live` |
 | Membership App | Club membership with payment integration, voting, e-commerce & events | Flutter, PHP | `Updating` |
-| MenuSnap | Food ordering system with QR code menus and POS | React, Node.js | `In Dev` |
 | KahwinSettle | Marriage management system for mobile | Flutter, GetX | `In Dev` |
 
 ---
